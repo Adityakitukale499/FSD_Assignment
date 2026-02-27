@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p1",
+    "name": "Budget Laptop Pro",
+    "category": "Laptops",
+    "price": 449.99,
+    "description": "Reliable everyday laptop for work and study. 8GB RAM, 256GB SSD.",
+    "tags": ["budget", "everyday", "student"]
+  },
+  {
+    "id": "p2",
+    "name": "Gaming Beast X1",
+    "category": "Laptops",
+    "price": 1299.99,
+    "description": "High-performance gaming laptop with RTX 4060, 16GB RAM, 512GB NVMe.",
+    "tags": ["gaming", "performance", "rtx"]
+  },
+  {
+    "id": "p3",
+    "name": "Ultrabook Elite",
+    "category": "Laptops",
+    "price": 899.99,
+    "description": "Slim, lightweight ultrabook with 12-hour battery. Ideal for travel.",
+    "tags": ["portable", "battery", "business"]
+  },
+  {
+    "id": "p4",
+    "name": "Wireless Earbuds Pro",
+    "category": "Audio",
+    "price": 129.99,
+    "description": "Noise-cancelling wireless earbuds with 24h total battery life.",
+    "tags": ["audio", "wireless", "noise-cancelling"]
+  },
+  {
+    "id": "p5",
+    "name": "Mechanical Keyboard RGB",
+    "category": "Accessories",
+    "price": 89.99,
+    "description": "Tenkeyless mechanical keyboard with Cherry MX switches and per-key RGB.",
+    "tags": ["keyboard", "gaming", "rgb"]
+  },
+  {
+    "id": "p6",
+    "name": "27\" 4K Monitor",
+    "category": "Monitors",
+    "price": 349.99,
+    "description": "27-inch 4K IPS display with 99% sRGB. Great for design and media.",
+    "tags": ["monitor", "4k", "design"]
+  },
+  {
+    "id": "p7",
+    "name": "Student Laptop Plus",
+    "category": "Laptops",
+    "price": 529.99,
+    "description": "Affordable laptop with 8GB RAM, 512GB storage. Includes student discount.",
+    "tags": ["budget", "student", "value"]
+  },
+  {
+    "id": "p8",
+    "name": "Portable SSD 1TB",
+    "category": "Storage",
+    "price": 119.99,
+    "description": "USB 3.2 portable SSD, 1TB. Rugged and fast for backups and travel.",
+    "tags": ["storage", "portable", "backup"]
+  }
+]
